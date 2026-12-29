@@ -1,0 +1,25 @@
+sumber,resolusi_p,durasi_menit,data_mb
+S1 Chen dkk. (ICDCS 2019),144,1,0.75
+S1 Chen dkk. (ICDCS 2019),240,1,2.8125
+S1 Chen dkk. (ICDCS 2019),360,1,5.625
+S1 Chen dkk. (ICDCS 2019),480,1,11.25
+S1 Chen dkk. (ICDCS 2019),720,1,22.5
+S1 Chen dkk. (ICDCS 2019),1080,1,43.5
+S2 Android Authority,144,1,1.0
+S2 Android Authority,240,1,3.75
+S2 Android Authority,360,1,6.25
+S2 Android Authority,480,1,9.5
+S2 Android Authority,720,1,32.5
+S2 Android Authority,1080,1,59.0
+S3 WhistleOut,144,1,1.3
+S3 WhistleOut,240,1,3.3
+S3 WhistleOut,360,1,5
+S3 WhistleOut,480,1,8.3
+S3 WhistleOut,720,1,25
+S3 WhistleOut,1080,1,50
+S4 Orange Travel,144,1,1.9
+S4 Orange Travel,240,1,2.7
+S4 Orange Travel,360,1,4.4
+S4 Orange Travel,480,1,7.7
+S4 Orange Travel,720,1,14.5
+S4 Orange Travel,1080,1,27
